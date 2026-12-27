@@ -1,6 +1,6 @@
 streamlit
 google-genai
 edge-tts
-request
+requests
 pillow
 python-telegram-bot
