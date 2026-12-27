@@ -1,1 +1,5 @@
-edge_tts
+streamlit
+google-genai edge-tts
+request
+pillow
+python-telegram-bot
