@@ -1,2 +1,2 @@
 pillow
-edge_tts
+edge-tts
